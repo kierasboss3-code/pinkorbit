@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "pinkorbit",
+  "version": "${version}",
+  "name": "Pink Orbit",
+  "description": "Różowo-fioletowe orbity wokół gracza, na którego celujesz.",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.pinkorbit.PinkOrbitClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
