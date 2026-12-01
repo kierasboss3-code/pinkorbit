@@ -8,13 +8,12 @@ import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.particle.DustParticleEffect;
 
 public class PinkOrbitClient implements ClientModInitializer {
-    // === USTAWIENIA (zmień i zbuduj ponownie) ===
-    static final int PINK = 0xE64C7C;      // kolor różowy (z filmiku)
-    static final int PURPLE = 0x823CBE;    // kolor fioletowy (z filmiku)
-    static final int RINGS = 3;            // ile pierścieni
-    static final int PER_RING = 14;        // cząsteczek na pierścień
-    static final double RADIUS = 0.9;      // promień orbity
-    static final double SPEED = 0.22;      // prędkość obrotu
+    static final int PINK = 0xE64C7C;
+    static final int PURPLE = 0x823CBE;
+    static final int RINGS = 3;
+    static final int PER_RING = 14;
+    static final double RADIUS = 0.9;
+    static final double SPEED = 0.22;
 
     private int tick = 0;
 
@@ -40,7 +39,7 @@ public class PinkOrbitClient implements ClientModInitializer {
                 double a = dir * tick * SPEED + i * (Math.PI * 2 / PER_RING) + r * 0.9;
                 double x = p.getX() + Math.cos(a) * RADIUS;
                 double z = p.getZ() + Math.sin(a) * RADIUS;
-                mc.world.addParticle(fx, x, y, z, 0, 0, 0);
+                mc.world.addParticleClient(fx, x, y, z, 0, 0, 0);
             }
         }
     }
